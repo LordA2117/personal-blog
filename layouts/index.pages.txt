@@ -1,3 +1,5 @@
-{{- range site.AllPages -}}
-{{ .Permalink }}
-{{ end -}}
+{{ range hugo.Sites }}
+  {{ range .Pages}}
+		{{ .Permalink }}
+	{{ end }}
+{{ end }}
