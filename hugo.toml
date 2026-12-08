@@ -2,7 +2,7 @@ baseURL = 'https://blogs.bobbysmiles.xyz/'
 locale = 'en-us'
 title = "Bobby's Headspace"
 
-theme = "re-terminal"
+theme = "risotto"
 enableRobotsTXT = true
 
 [params]

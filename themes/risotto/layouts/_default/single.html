@@ -4,6 +4,9 @@
     </header>
     <div class="content__body">
         {{ .Content }}
+				{{ if eq .Section "posts" }}
+					{{ partial "comments.html" . }}
+				{{ end }}
     </div>
     <footer class="content__footer"></footer>
 {{ end }}
