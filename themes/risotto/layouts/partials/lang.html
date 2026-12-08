@@ -1,0 +1,28 @@
+
+<p>
+  {{ with .Rotate "language" }}
+    {{ $pageName := "" }}
+
+    {{ range $.Site.Menus.main }}
+      {{ if eq $.Permalink (.URL | absLangURL) }}
+        {{ $pageName = .Name }}
+      {{ end }}
+    {{ end }}
+
+    {{ range . }}
+      {{ if eq .Site.Language $.Site.Language }}
+        <br/>
+				<!--<span class="active">$echo $LANG<br/>-->
+          <b>{{ .Site.Language.LanguageName }}</b>
+        </span>
+        <br/>
+      {{ else }}
+        <br/>
+        <a href="{{ .Permalink }}">export LANG={{ .Site.Language.LanguageName }}; ./{{ $pageName }}</a>
+        <br/>
+      {{ end }}
+    {{ end }}
+  {{ end }}
+</p>
+<br/><br/>
+

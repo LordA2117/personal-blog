@@ -2,7 +2,7 @@ baseURL = 'https://blogs.bobbysmiles.xyz/'
 locale = 'en-us'
 title = "Bobby's Headspace"
 
-theme = "re-terminal"
+theme = "risotto"
 enableRobotsTXT = true
 
 [params]
@@ -63,6 +63,10 @@ enableRobotsTXT = true
 				identifier = "support"
 				name = "Support"
 				url = "https://ko-fi.com/lorda2117"
+			[[languages.en.menu.main]]
+				identifier = "posts"
+				name = "Posts"
+				url = "/posts"
 
 [caches]
   [caches.images]
